@@ -46,9 +46,19 @@ Hi, I'm **shayedzaman3**. This README shares what I'm building, the tools I use,
 </p>
 ## Connect
 
+Email: shayedzaman3@gmail.com
+
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/social?username=shayedzaman3&theme=github-dark&mode=light" />
-    <img src="https://www.gitskins.com/api/section/social?username=shayedzaman3&theme=github-dark" alt="shayedzaman3 social section" />
+    <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/social?username=shayedzaman3&theme=github-dark&email=shayedzaman3%40gmail.com&mode=light" />
+    <img src="https://www.gitskins.com/api/section/social?username=shayedzaman3&theme=github-dark&email=shayedzaman3%40gmail.com" alt="shayedzaman3 social section" />
+  </picture>
+</p>
+## Heatmap
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/social?username=shayedzaman3&theme=github-dark&email=shayedzaman3%40gmail.com&mode=light" />
+    <img src="https://www.gitskins.com/api/section/social?username=shayedzaman3&theme=github-dark&email=shayedzaman3%40gmail.com" alt="shayedzaman3 social section" />
   </picture>
 </p>
